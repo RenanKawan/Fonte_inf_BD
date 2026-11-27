@@ -160,7 +160,7 @@ Este repositório reúne as atividades desenvolvidas na disciplina de *Fontes de
 
 📁 Arquivo do projeto: *ANALIZE GLOBAL - EXPECTATIVA DE VIDA.pbix*
 
-<img width="889" height="496" alt="Dashboard de expectativa de vida" src="https://github.com/user-attachments/assets/f372cbc9-0a12-4214-a175-3664c2c74e28" />
+<img width="889" height="497" alt="Dashboard de expectativa de vida" src="imagens/expectativa-vida-azul.png" />
 
 <br><br>
 
