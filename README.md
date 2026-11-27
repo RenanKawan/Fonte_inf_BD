@@ -158,7 +158,7 @@ Este repositório reúne as atividades desenvolvidas na disciplina de *Fontes de
 
 📚 Fonte dos dados: [Our World in Data — Life Expectancy](https://ourworldindata.org/grapher/life-expectancy)
 
-📁 Arquivo do projeto: *ANALIZE GLOBAL - EXPECTATIVA DE VIDA.pbix*
+📁 Arquivo do projeto: *ANÁLISE GLOBAL - EXPECTATIVA DE VIDA.pbix*
 
 <img width="889" height="497" alt="Dashboard de expectativa de vida" src="imagens/expectativa-vida-azul.png" />
 
